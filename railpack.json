@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "provider": "node",
+  "build": { "buildCommand": "npm install" },
+  "deploy": { "startCommand": "npm start" }
+}
